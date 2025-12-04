@@ -1,0 +1,20 @@
+_4Uv7xZXJedRRMuIKGk8TdWiCRoAd5e47EQYe ---> token
+
+
+ 11  vim file1
+   12  ls
+   13  git add file1 ----> 
+   14  git status ---->
+
+   21  git config --global user.name "siva" --->
+   22  git config --global user.email "siva123@gmail.com" --->
+   23  git config --list --->
+   24  
+   25  git commit -m "this is file1" --->
+   26  git log -->
+   27  git log --oneline --->
+   28  git show c6e8146 --->
+   29  
+   30  git remote add origin https://github.com/virat1238555/siva-repo
+   31  git branch
+   32  git push -u origin master
